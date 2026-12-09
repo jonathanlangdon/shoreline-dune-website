@@ -299,17 +299,18 @@ button {
   color: rgba(23, 32, 30, 0.68);
 }
 .product-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   gap: 1.2rem;
 }
-@media (min-width: 1201px) {
-  .product-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
 .product-card {
+  flex: 1 1 calc((100% - 1.2rem) / 2);
   min-width: 0;
+}
+@media (min-width: 1201px) {
+  .product-card {
+    flex-basis: calc((100% - 2.4rem) / 3);
+  }
 }
 .product-card[hidden] {
   display: none;
@@ -1345,8 +1346,8 @@ footer p a {
     margin-bottom: 3.5rem;
   }
 
-  .product-grid {
-    grid-template-columns: 1fr;
+  .product-card {
+    flex-basis: 100%;
   }
 
   .product-art {
