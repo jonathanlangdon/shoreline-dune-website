@@ -1444,3 +1444,32 @@ footer p a {
     transform: none;
   }
 }
+
+/* Memory Buff availability and App Store badge */
+.memory-availability {
+  margin: 1rem 0 0.5rem;
+  color: rgba(23, 32, 30, 0.68);
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+.app-store-link {
+  display: block;
+  width: fit-content;
+  /* The 10px padding is the badge's clear space; the negative margin lines the artwork up with the text above. */
+  margin: 10px 0 0 -10px;
+  padding: 10px;
+}
+.app-store-link:focus-visible {
+  outline: 3px solid var(--lake);
+  outline-offset: 2px;
+}
+.app-store-link img {
+  display: block;
+  width: 119.664px;
+  height: 40px;
+}
+.apple-legal {
+  grid-column: 1 / -1;
+  text-transform: none;
+  letter-spacing: normal;
+}
