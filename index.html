@@ -131,8 +131,8 @@
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <!-- Bump this version whenever the CSS or JavaScript changes. -->
-    <link rel="preload" href="styles.css?v=20261213-1" as="style" />
-    <link rel="stylesheet" href="styles.css?v=20261213-1" />
+    <link rel="preload" href="styles.css?v=20261216-1" as="style" />
+    <link rel="stylesheet" href="styles.css?v=20261216-1" />
     <script src="script.js?v=20260829-6" defer></script>
     <noscript
       ><style>
@@ -289,7 +289,8 @@
         </div>
 
         <div class="product-grid">
-          <article class="product-card product-one reveal">
+          <!-- No scroll reveal on this card: Apple's guidelines do not allow the App Store badge to be animated. -->
+          <article class="product-card product-one">
             <a class="product-art product-art-link workout-art" href="https://noreps.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit NoReps">
               <picture class="workout-scene">
                 <img
@@ -366,19 +367,18 @@
                 <li>Guided tempo</li>
                 <li>TUT workouts</li>
               </ul>
-              <div class="workout-actions">
-                <a
-                  class="workout-link"
-                  href="https://noreps.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Visit noreps.app <span aria-hidden="true">↗</span>
-                </a>
-                <span class="status workout-status">
-                  <i></i> Coming soon
-                </span>
-              </div>
+              <p class="noreps-availability">Free for iPhone and iPad, with optional Premium.</p>
+              <a
+                class="workout-link"
+                href="https://noreps.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit noreps.app <span aria-hidden="true">↗</span>
+              </a>
+              <a class="app-store-link" href="https://apps.apple.com/app/id6826028045" target="_blank" rel="noopener noreferrer">
+                <img src="images/app-store-badge.svg" alt="Download on the App Store" width="119.664" height="40" />
+              </a>
             </div>
           </article>
 
