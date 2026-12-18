@@ -1446,7 +1446,8 @@ footer p a {
 }
 
 /* Memory Buff availability and App Store badge */
-.memory-availability {
+.memory-availability,
+.noreps-availability {
   margin: 1rem 0 0.5rem;
   color: rgba(23, 32, 30, 0.68);
   font-size: 0.875rem;
